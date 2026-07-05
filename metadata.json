@@ -1,0 +1,6 @@
+{
+  "name": "Twenty-Nine Card Game",
+  "description": "A multiplayer and single-player twenty-nine card game with real-time room system, score tracking, and chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

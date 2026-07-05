@@ -1,0 +1,18 @@
+{
+  "short_name": "Twenty-Nine",
+  "name": "Twenty-Nine Card Game",
+  "description": "Multiplayer 29 Card Game with bots, rooms, and chat.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3233/3233149.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
